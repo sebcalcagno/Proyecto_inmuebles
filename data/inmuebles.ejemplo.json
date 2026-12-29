@@ -1,0 +1,33 @@
+[
+  {
+    "id": "ph-saavedra-01",
+    "title": "PH 3 ambientes con patio en Saavedra",
+    "description": "PH al frente, reciclado, con patio propio y sin expensas.",
+    "operation": "venta",
+    "propertyType": "ph",
+    "price": 178000,
+    "currency": "USD",
+    "address": "Vilela 1234, PH 2",
+    "zone": "Saavedra",
+    "rooms": 3,
+    "areaM2": 72,
+    "garage": false,
+    "creditEligible": true,
+    "photos": ["/inmuebles/ph-saavedra-01-frente.jpg", "/inmuebles/ph-saavedra-01-patio.jpg"],
+    "url": "https://ejemplo.com/aviso-original"
+  },
+  {
+    "id": "depto-nunez-01",
+    "title": "Departamento 2 ambientes en Núñez",
+    "operation": "alquiler",
+    "propertyType": "departamento",
+    "price": 950000,
+    "currency": "ARS",
+    "expenses": 140000,
+    "address": "Grecia 3456, 4° B",
+    "zone": "Núñez",
+    "rooms": 2,
+    "areaM2": 48,
+    "photos": []
+  }
+]
