@@ -4,7 +4,7 @@ Buscador de inmuebles con IA. El usuario le cuenta a un agente qué busca (texto
 
 **En producción:** https://buscador-prop.vercel.app · **Documentación:** [arquitectura y operación](docs/arquitectura.md) · [datos: inmuebles propios y sintéticos](docs/datos.md)
 
-Plan y arquitectura: doc "Buscador de inmuebles con IA — Plan y arquitectura" (pestaña *Plan de implementación*).
+
 
 ## Estado
 
