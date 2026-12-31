@@ -6,7 +6,7 @@ Qué hace: una persona le cuenta a un agente qué inmueble busca, el agente guar
 
 | Pieza | Dónde | Para qué |
 | --- | --- | --- |
-| Código | GitHub, `sebcalcagno/buscador-prop` (privado) | Un push a `main` despliega producción |
+| Código | GitHub, `sebcalcagno/buscador-prop` | Un push a `main` despliega producción |
 | Panel y agente | Vercel (plan Hobby), https://buscador-prop.vercel.app | Next.js 16 y el agente eve, en un solo proyecto |
 | Base de datos | Neon, AWS us-east-1 | Postgres con pgvector, 9 tablas |
 | Modelos | Vercel AI Gateway | Clave propia, con tope de USD 5 por mes |
