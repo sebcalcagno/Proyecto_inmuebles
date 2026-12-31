@@ -41,7 +41,7 @@ tests/            unit (core) e integration (corridas, feedback, despachador, to
 
 ## Desarrollo local
 
-Requisitos: Node 24 (`/opt/homebrew/opt/node@24/bin` en esta máquina) y Postgres con pgvector.
+Requisitos: Node 24 o superior y Postgres con pgvector.
 
 ```bash
 npm install
